@@ -57,32 +57,34 @@ Display answer and continue conversation
 
 6. Installation and setup
 
-Install the required library:
-    pip install google-genai
+  Install the required library:
+      pip install google-genai
 
-Configure your Gemini API key securely using an environment variable.
-Run the Python application:
-      python app.py
+  Configure your Gemini API key securely using an environment variable.
+     Run the Python application:
+          python app.py
 
 
 7. Sample interaction
-User: What is Python?
 
-AI: Python is a high-level programming language.
-    It is easy to learn and widely used in
-    Data Science, AI and automation.
+    User: What is Python?
 
-User: Give me an example.
+   AI: Python is a high-level programming language.
+   It is easy to learn and widely used in
+   Data Science, AI and automation.
 
-AI: print("Hello, World!")
+   User: Give me an example.
+
+   AI: print("Hello, World!")
 
 
-8. Future enhancements
-- Develop a Streamlit-based chatbot interface.
-- Add more programming language specialists.
-- Improve question classification.
-- Add code execution and debugging assistance.
-- Enhance conversation history management.
+9. Future enhancements
+  
+  - Develop a Streamlit-based chatbot interface.
+  - Add more programming language specialists.
+  - Improve question classification.
+  - Add code execution and debugging assistance.
+  - Enhance conversation history management.
 
 9. Conclusion
 
